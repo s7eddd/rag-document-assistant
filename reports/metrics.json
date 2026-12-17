@@ -1,0 +1,38 @@
+{
+  "passages": 1204,
+  "questions": 11873,
+  "tune_questions": 3247,
+  "test_questions": 8626,
+  "unanswerable_share": 0.5007,
+  "best_retriever_on_tune": "BM25",
+  "retriever_used": "bm25",
+  "bm25_test": {
+    "recall@1": 0.7995,
+    "recall@3": 0.9148,
+    "recall@5": 0.9396,
+    "recall@10": 0.9595,
+    "mrr@10": 0.8602,
+    "ms_per_query": 0.0087
+  },
+  "answer_in_top3_context": 0.9281,
+  "answer_sentence_correct": 0.715,
+  "guard_auc_answerable_vs_not": 0.6381,
+  "guard_auc_correct_vs_not": 0.7414,
+  "guard_threshold": 0.41,
+  "learned_guard": {
+    "threshold": 0.41,
+    "overall_accuracy": 0.5732,
+    "answered_rate": 0.3778,
+    "accuracy_when_answered": 0.5652,
+    "answerable_answered_correctly": 0.4314,
+    "unanswerable_declined": 0.7121
+  },
+  "always_answer": {
+    "threshold": 0.5,
+    "overall_accuracy": 0.3539,
+    "answered_rate": 1.0,
+    "accuracy_when_answered": 0.3539,
+    "answerable_answered_correctly": 0.715,
+    "unanswerable_declined": 0.0
+  }
+}
