@@ -1,0 +1,20 @@
+data:
+  path: data/squad_v2_dev.json
+  url: https://raw.githubusercontent.com/rajpurkar/SQuAD-explorer/master/dataset/dev-v2.0.json
+  tune_articles: 10        # articles used to pick settings and train the guardrail
+  random_state: 42
+
+retrieval:
+  bm25_k1: 1.5
+  bm25_b: 0.75
+  method: bm25             # bm25 | hybrid. bm25 won on the tune articles (see README)
+  lsa_components: 400
+  rrf_k: 60
+  dense_weight: 0.1        # weight of the dense scores in weighted hybrid fusion
+  top_k: 3                 # passages handed to the answer step
+
+answer:
+  generator: extractive    # extractive | ollama | transformers
+  ollama_model: qwen2.5:1.5b-instruct
+  hf_model: Qwen/Qwen2.5-0.5B-Instruct
+  max_new_tokens: 120
