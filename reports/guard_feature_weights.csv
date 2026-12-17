@@ -1,0 +1,11 @@
+feature,weight
+sent_coverage,0.7863
+passage_coverage,-0.5237
+sent_gap,0.3759
+has_negation,-0.336
+entity_match,0.2303
+dense_gap,-0.1967
+dense_top1,0.1765
+bm25_top1,0.175
+question_terms,0.1679
+bm25_gap,-0.0466
